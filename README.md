@@ -3,7 +3,7 @@
 Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused on building a solid foundation in programming logic, algorithms, and software development.
 
 - 🌱 Currently studying **Java**, **Algorithms**, and **Computer Architecture**
-- 🎯 Long-term focus: **Software Engineering**, **Machine Learning**, and **Data Science**
+- 🎯 Long-term focus: **Software Engineering** and **Machine Learning**
 - 💼 Open to **IT & Software Development internship** opportunities
 
 ---

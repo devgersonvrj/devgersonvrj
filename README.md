@@ -22,7 +22,8 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ### GitHub Stats
 
 <p align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=devgersonvrj&show_icons=true&theme=dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="160" src="https://streak-stats.demolab.com?user=devgersonvrj&theme=dark&background=0D1117&border=30363D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+</p>
   <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devgersonvrj&layout=compact&theme=dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=C9D1D9" alt="Top Languages" />
 </p>
 

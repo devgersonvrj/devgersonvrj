@@ -19,14 +19,9 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 ---
 
-### GitHub Stats
-
-<p align="left">
-  <img height="160" src="https://streak-stats.demolab.com?user=devgersonvrj&theme=dark&background=0D1117&border=30363D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
-</p>
 <p align="left">
   <img src="https://img.shields.io/badge/PT--BR-Native-111111?style=for-the-badge" alt="Portuguese" />
-  <img src="https://img.shields.io/badge/EN-Studying-111111?style=for-the-badge" alt="English" />
+  <img src="https://img.shields.io/badge/EN-Intermediate-111111?style=for-the-badge" alt="English" />
 </p>
 
 ---

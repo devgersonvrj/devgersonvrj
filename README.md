@@ -15,7 +15,6 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
   <img src="https://img.shields.io/badge/Eclipse_IDE-111111?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE" />
   <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Draw.io-111111?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Draw.io" />
 </p>
 
 ---

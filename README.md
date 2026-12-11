@@ -17,10 +17,10 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ---
 
 <p align="left">
-  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" width="175" alt="Portuguese Native" />
+  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" width="210" alt="Portuguese Native" />
   <img src="https://img.shields.io/badge/🇺🇸%20EN-Intermediate-111111?style=for-the-badge&labelColor=444444" width="210" alt="English Intermediate" />
-  <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" width="145" alt="French Basic" />
-  <img src="https://img.shields.io/badge/🇪🇸%20ES-Basic-111111?style=for-the-badge&labelColor=444444" width="145" alt="Spanish Basic" />
+  <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" width="210" alt="French Basic" />
+  <img src="https://img.shields.io/badge/🇪🇸%20ES-Basic-111111?style=for-the-badge&labelColor=444444" width="210" alt="Spanish Basic" />
 </p>
 
 ---
@@ -29,9 +29,9 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/devgersonvrj/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" width="138" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" width="100" alt="LinkedIn" />
   </a>
   <a href="mailto:devgersonvrj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" width="114" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" width="100" alt="Email" />
   </a>
 </p>

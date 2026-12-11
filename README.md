@@ -10,9 +10,7 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 ### Languages
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="60" alt="Java" />
-</p>
+<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" height="48" alt="Java" />
 
 ---
 

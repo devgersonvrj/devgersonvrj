@@ -29,9 +29,9 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/devgersonvrj/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" width="138" alt="LinkedIn" />
   </a>
   <a href="mailto:devgersonvrj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" width="114" alt="Email" />
   </a>
 </p>

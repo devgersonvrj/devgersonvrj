@@ -17,7 +17,7 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ---
 
 <p align="left">
-  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" width="175" alt="Portuguese Native" />
+  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" width="210" alt="Portuguese Native" />
   <img src="https://img.shields.io/badge/🇺🇸%20EN-Intermediate-111111?style=for-the-badge&labelColor=444444" width="210" alt="English Intermediate" />
   <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" width="145" alt="French Basic" />
   <img src="https://img.shields.io/badge/🇪🇸%20ES-Basic-111111?style=for-the-badge&labelColor=444444" width="145" alt="Spanish Basic" />

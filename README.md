@@ -17,9 +17,9 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ---
 
 <p align="left">
-  <img src="https://hatscripts.github.io/circle-flags/flags/br.svg" height="24" alt="Portuguese Native" title="PT-BR: Native" />
-  <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" height="24" alt="English Intermediate" title="EN: Intermediate" />
-  <img src="https://hatscripts.github.io/circle-flags/flags/fr.svg" height="24" alt="French Basic" title="FR: Basic" />
+  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" alt="Portuguese Native" />
+  <img src="https://img.shields.io/badge/🇺🇸%20EN-Intermediate-111111?style=for-the-badge&labelColor=444444" alt="English Intermediate" />
+  <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" alt="French Basic" />
 </p>
 
 ---

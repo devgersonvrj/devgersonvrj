@@ -11,7 +11,7 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ### Languages
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="60" alt="Java" />
 </p>
 
 ---
@@ -32,10 +32,10 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ### Connect
 
 <p align="left">
-  <a href="SEU-LINK-DO-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/devgersonvrj/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU-EMAIL">
+  <a href="mailto:devgersonvrj@gmail.com">
     <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>

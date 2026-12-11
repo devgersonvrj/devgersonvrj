@@ -1,4 +1,4 @@
-### Hi, I'm Gerson Ramos
+## Hi, I'm Gerson Ramos
 
 Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused on building a solid foundation in programming logic, algorithms, and software development.
 
@@ -8,20 +8,23 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 ---
 
-### Tech Stack & Tools
+### Languages
 
 <p align="left">
   <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Eclipse_IDE-111111?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
 
+### Featured Projects
+
+- **[ControleBilheteria](https://github.com/devgersonvrj/SEU-REPOSITORIO)** — Console-based ticketing control system built in **Java**, applying programming logic, control structures, arrays, and modular methods.
+
+---
+
 <p align="left">
-  <img src="https://img.shields.io/badge/PT--BR-Native-111111?style=for-the-badge" alt="Portuguese" />
-  <img src="https://img.shields.io/badge/EN-Intermediate-111111?style=for-the-badge" alt="English" />
+  <img src="https://img.shields.io/badge/PT--BR-Native-111111?style=for-the-badge&labelColor=444444" alt="Portuguese Native" />
+  <img src="https://img.shields.io/badge/EN-Intermediate-111111?style=for-the-badge&labelColor=444444" alt="English Intermediate" />
 </p>
 
 ---
@@ -29,10 +32,10 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ### Connect
 
 <p align="left">
-  <a href=https://www.linkedin.com/in/devgersonvrj/ target="_blank">
+  <a href="SEU-LINK-DO-LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href=devgersonvrj@gmail.com>
+  <a href="mailto:SEU-EMAIL">
     <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>

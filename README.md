@@ -11,15 +11,15 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 ### Languages
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="60" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="100" alt="Java" />
 </p>
 
 ---
 
 <p align="left">
-  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" height="34" alt="Portuguese Native" />
-  <img src="https://img.shields.io/badge/🇺🇸%20EN-Intermediate-111111?style=for-the-badge&labelColor=444444" height="34" alt="English Intermediate" />
-  <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" height="34" alt="French Basic" />
+  <img src="https://img.shields.io/badge/🇧🇷%20PT--BR-Native-111111?style=for-the-badge&labelColor=444444" height="42" alt="Portuguese Native" />
+  <img src="https://img.shields.io/badge/🇺🇸%20EN-Intermediate-111111?style=for-the-badge&labelColor=444444" height="42" alt="English Intermediate" />
+  <img src="https://img.shields.io/badge/🇫🇷%20FR-Basic-111111?style=for-the-badge&labelColor=444444" height="42" alt="French Basic" />
 </p>
 
 ---
@@ -28,9 +28,9 @@ Systems Analysis & Development student at **UCSal** (Salvador, Brazil), focused 
 
 <p align="left">
   <a href="https://www.linkedin.com/in/devgersonvrj/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" height="42" alt="LinkedIn" />
   </a>
   <a href="mailto:devgersonvrj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" height="42" alt="Email" />
   </a>
 </p>
